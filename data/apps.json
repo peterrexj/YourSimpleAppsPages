@@ -33,6 +33,32 @@
       }
     },
     {
+      "id": "facevault",
+      "name": "FaceVault: Photo People Finder",
+      "icon": "images/facevault/logo.svg",
+      "landscapeImage": "images/facevault/landscape.png",
+      "shortDescription": "Find and name the people in your photos. FaceVault groups the faces in your library into people, so you name someone once and find them everywhere. Private: it works fully on your device, with no account and no upload.",
+      "detailedDescription": "<h3>Who is in all those photos?</h3><p>FaceVault finds the faces in your photo library, groups the look-alikes into people, and lets you name each person once. Then tap a name to see every photo they are in.</p><p>Everything happens on your device. There is no account, no cloud and no upload: your photos and the face data stay on your phone.</p><h3>How it works</h3><ol><li><b>Scan.</b> Scan your whole library, or just the folders you choose. Scanning pauses and resumes, and picks up where it left off.</li><li><b>Meet your people.</b> FaceVault finds every face and groups the look-alikes into people.</li><li><b>Name them once.</b> A guided &ldquo;who is this?&rdquo; flow takes you through one person at a time, or tap a face in any photo to name it. Names you have used before are suggested as you type.</li><li><b>Find more.</b> Deep match shows faces that look like someone you named. Strong matches are ticked for you and you decide what to add. Confirm likely matches in one tap.</li><li><b>Tidy up.</b> Merge two people who turn out to be the same person, and stop tracking or remove many people at once.</li></ol><h3>Built for big libraries</h3><ul><li>Handles thousands of photos and faces</li><li>Photos, people and faces load as you scroll</li><li>Copies of the same picture are recognised and handled automatically</li><li>Dark and light themes</li></ul><h3>Free to try, unlock once</h3><p>The free version scans your first 100 photos and lets you name and manage the 2 people who appear most. One in-app purchase unlocks your whole library and everyone in it: no subscription, no account. &ldquo;Restore purchase&rdquo; brings it back on a new phone.</p><h3>Private by design</h3><ul><li>Works offline. Your photos and face data never leave your device</li><li>No account, no ads, no tracking</li><li>Delete all face data at any time in Settings</li><li>Your photos are never copied or changed</li></ul><p><i>FaceVault matches faces by how similar they look. It can make mistakes, so please review matches before relying on them. It is not for identifying people, security or legal use. See the <a href=\"privacy-policies/facevault-disclaimer.html\">disclaimer</a>.</i></p>",
+      "features": [
+        "Face Grouping",
+        "People",
+        "Photo Organizer",
+        "Deep Match",
+        "Merge People",
+        "Offline",
+        "Private",
+        "No Account",
+        "Themes"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/facevault-privacy.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
       "id": "popes",
       "name": "Popes of the Cathloic Church",
       "icon": "images/popes/popes-logo.png",
