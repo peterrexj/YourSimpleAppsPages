@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Guide – EchoGrid: Idle Grid Strategy</title>
+<meta name="description" content="How to play EchoGrid: tiles, synergies, Memory Shards and upgrades explained.">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/blog-post.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+.g-toc{background:rgba(127,127,127,.1);border-radius:12px;padding:14px 22px;margin:18px 0}
+.g-toc ol{margin:6px 0 0 18px}
+section{margin:42px 0} section h2{margin-bottom:12px}
+.g-row{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin:20px 0}
+.g-fig{margin:0;width:230px;text-align:center}
+.g-fig img{width:100%;height:auto;display:block}
+.g-fig figcaption,.g-pdf figcaption{font-size:.85rem;opacity:.8;margin-top:6px}
+.g-pdfs{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+.g-pdf{margin:0;width:200px;text-align:center}
+.g-pdf img{width:100%;height:auto;border:1px solid rgba(127,127,127,.35);border-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.g-note{background:rgba(127,127,127,.12);border-left:4px solid var(--primary-color);padding:10px 14px;border-radius:6px}
+.g-steps li{margin:8px 0}
+.g-purpose,.g-calc,.g-watch{border-radius:8px;padding:10px 14px;margin:14px 0;font-size:.95rem}
+.g-purpose p,.g-calc p,.g-watch p{margin:4px 0 0}
+.g-purpose{background:rgba(70,130,200,.12);border-left:4px solid #4682c8}
+.g-calc{background:rgba(60,170,120,.12);border-left:4px solid #3caa78}
+.g-watch{background:rgba(220,150,40,.14);border-left:4px solid #dc9628}
+.g-split{display:flex;flex-wrap:wrap;gap:26px;align-items:flex-start;margin:34px 0;padding-top:20px;border-top:1px solid rgba(127,127,127,.25)}
+.g-split .g-fig{flex:0 0 230px}.g-split .g-text{flex:1 1 320px;min-width:0}
+.g-split h3{margin-top:0}
+</style>
+</head>
+<body>
+<div class="bg-circle-left"></div><div class="bg-circle-right"></div>
+<header class="header">
+<a href="../index.html"><img src="../images/logo-icon.png" alt="Company Logo" class="header-logo"></a>
+<h1 class="header-title"><a href="../index.html" style="color:inherit;text-decoration:none;">User Guide</a></h1>
+<div class="header-wave"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,0 L1440,0 C1440,0 1080,70 720,70 C360,70 0,0 0,0 Z"></path></svg></div>
+<div class="theme-switcher"><button class="theme-toggle" id="themeToggle"><i class="fas fa-sun light-icon"></i><i class="fas fa-moon dark-icon"></i></button></div>
+</header>
+<div class="container"><main><div class="blog-post-container">
+<a href="../app-details.html?id=echogrid" class="back-to-blog"><i class="fas fa-arrow-left"></i> Back to the app</a>
+<article class="blog-post">
+<header class="blog-post-header"><h1 class="blog-post-title">EchoGrid: the complete guide</h1></header>
+<div class="blog-post-content">
+<p>EchoGrid is a short strategy game about building an energy grid inside a repeating time loop. This guide explains how a run works, what each tile does and how to build layouts that score.</p>
+<nav class="g-toc"><b>In this guide</b><ol><li><a href="#goal">The idea</a></li><li><a href="#run">A run, step by step</a></li><li><a href="#tiles">The four tiles</a></li><li><a href="#synergy">Layouts that score</a></li><li><a href="#resources">Energy, score and Memory Shards</a></li><li><a href="#upgrades">Upgrades</a></li><li><a href="#tips">Tips for better runs</a></li><li><a href="#faq">Good to know</a></li></ol></nav>
+<section id="goal"><h2>The idea</h2>
+<p>EchoGrid puts you in charge of a tiny digital ecosystem trapped in a two-minute time loop. You place tiles on a 5×5 grid, they make energy and score on their own, and when the timer runs out the loop resets. What you keep are <b>Memory Shards</b>, which you spend on permanent upgrades. Each loop you come back a little stronger.</p><p class="g-note">The feeling to aim for: find a smarter layout before time runs out.</p>
+</section>
+<section id="run"><h2>A run, step by step</h2>
+<ol class="g-steps"><li>You start with <b>10 Energy</b> and an empty 5×5 grid, with a 2-minute countdown.</li><li>Tap a tile in the palette, then tap an empty cell to place it.</li><li>Every second the grid <b>ticks</b>: tiles generate energy and score automatically.</li><li>Spend the energy you earn on more tiles. You can place at any time, but tiles cannot be moved or removed once placed.</li><li>When the timer reaches zero the run ends and your stored score converts to Memory Shards.</li></ol><p>You can pause at any time.</p>
+</section>
+<section id="tiles"><h2>The four tiles</h2>
+<div class="g-purpose"><b>Generator (orange) · 2 energy</b><p>Makes +1 energy every tick. The backbone of every layout.</p></div><div class="g-purpose"><b>Relay (cyan) · 3 energy</b><p>Makes nothing alone, but every Generator touching it gets +1 energy per tick.</p></div><div class="g-calc"><b>Collector (green) · 4 energy</b><p>Turns nearby energy into stored score. More Generators beside it means more score each tick.</p></div><div class="g-watch"><b>Memory Node (purple) · 5 energy</b><p>Boosts the Memory Shards you earn at the end of the run. Best placed late, once you have score banked.</p></div>
+</section>
+<section id="synergy"><h2>Layouts that score</h2>
+<p>Tiles interact with their <b>up, down, left and right</b> neighbours. Diagonals do not count.</p><ul><li><b>Generator + Relay:</b> the Generator's output goes up for each Relay beside it.</li><li><b>Two Relays beside one Generator:</b> +2 energy per tick.</li><li><b>Generator + Collector:</b> the Collector captures more score each tick.</li><li><b>Memory Node anywhere:</b> bigger Shard reward at the end.</li></ul><p class="g-note">A lone Generator is weak. A Generator flanked by two Relays and feeding a Collector is a scoring machine.</p>
+</section>
+<section id="resources"><h2>Energy, score and Memory Shards</h2>
+<ul><li><b>Energy</b> is temporary. It starts at 10, Generators make it, and placing tiles spends it.</li><li><b>Stored score</b> is temporary. Collectors build it during the run.</li><li><b>Memory Shards</b> are permanent, the only thing that carries over. You earn about one Shard for every 10 stored score, and always earn some, even from a short run.</li></ul>
+</section>
+<section id="upgrades"><h2>Upgrades</h2>
+<p>Upgrades are permanent. More unlock as you complete more runs:</p><ul><li><b>From the start:</b> Energy Surge (more starting energy), Loop Extension (longer runs), Generator Amplifier (stronger Generators).</li><li><b>After 3 runs:</b> Collection Boost, Memory Lens (more Shards per run), Relay Amplifier.</li><li><b>After 10 runs:</b> stronger second-tier versions of the first set.</li></ul>
+</section>
+<section id="tips"><h2>Tips for better runs</h2>
+<ul><li>Spend your first energy on Generators, then add Relays beside them.</li><li>Get a Collector working early so score has time to build.</li><li>Save a Memory Node for the second half of the run.</li><li>Plan your layout while paused. Pausing costs nothing.</li></ul>
+</section>
+<section id="faq"><h2>Good to know</h2>
+<ul><li><b>Is anything uploaded?</b> No. EchoGrid has no accounts, no ads and no network features.</li><li><b>Can I undo a placement?</b> No. Think before you tap.</li><li><b>How do I reset?</b> Use Reset progress in Settings, or uninstall the game.</li><li><b>Need help?</b> Email <a href="mailto:yoursimpleapps@gmail.com">yoursimpleapps@gmail.com</a>.</li></ul>
+</section>
+
+</div></article></div></main></div>
+<script>
+(function(){var t=localStorage.getItem('app-theme')||'light';document.documentElement.setAttribute('data-theme',t);
+document.getElementById('themeToggle').addEventListener('click',function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+document.documentElement.setAttribute('data-theme',n);localStorage.setItem('app-theme',n);});})();
+</script>
+</body></html>

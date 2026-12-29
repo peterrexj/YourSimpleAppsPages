@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Guide – FaceVault: Photo People Finder</title>
+<meta name="description" content="A step-by-step guide to FaceVault: scan your library, name the people in your photos, confirm matches, tidy up, and keep everything private on your device.">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/blog-post.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+.g-toc{background:rgba(127,127,127,.1);border-radius:12px;padding:14px 22px;margin:18px 0}
+.g-toc ol{margin:6px 0 0 18px}
+section{margin:42px 0} section h2{margin-bottom:12px}
+.g-row{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin:20px 0}
+.g-fig{margin:0;width:230px;text-align:center}
+.g-fig img{width:100%;height:auto;display:block}
+.g-fig figcaption,.g-pdf figcaption{font-size:.85rem;opacity:.8;margin-top:6px}
+.g-pdfs{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+.g-pdf{margin:0;width:200px;text-align:center}
+.g-pdf img{width:100%;height:auto;border:1px solid rgba(127,127,127,.35);border-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.g-note{background:rgba(127,127,127,.12);border-left:4px solid var(--primary-color);padding:10px 14px;border-radius:6px}
+.g-steps li{margin:8px 0}
+.g-purpose,.g-calc,.g-watch{border-radius:8px;padding:10px 14px;margin:14px 0;font-size:.95rem}
+.g-purpose p,.g-calc p,.g-watch p{margin:4px 0 0}
+.g-purpose{background:rgba(70,130,200,.12);border-left:4px solid #4682c8}
+.g-calc{background:rgba(60,170,120,.12);border-left:4px solid #3caa78}
+.g-watch{background:rgba(220,150,40,.14);border-left:4px solid #dc9628}
+.g-split{display:flex;flex-wrap:wrap;gap:26px;align-items:flex-start;margin:34px 0;padding-top:20px;border-top:1px solid rgba(127,127,127,.25)}
+.g-split .g-fig{flex:0 0 230px}.g-split .g-text{flex:1 1 320px;min-width:0}
+.g-split h3{margin-top:0}
+</style>
+</head>
+<body>
+<div class="bg-circle-left"></div><div class="bg-circle-right"></div>
+<header class="header">
+<a href="../index.html"><img src="../images/logo-icon.png" alt="Company Logo" class="header-logo"></a>
+<h1 class="header-title"><a href="../index.html" style="color:inherit;text-decoration:none;">User Guide</a></h1>
+<div class="header-wave"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,0 L1440,0 C1440,0 1080,70 720,70 C360,70 0,0 0,0 Z"></path></svg></div>
+<div class="theme-switcher"><button class="theme-toggle" id="themeToggle"><i class="fas fa-sun light-icon"></i><i class="fas fa-moon dark-icon"></i></button></div>
+</header>
+<div class="container"><main><div class="blog-post-container">
+<a href="../app-details.html?id=facevault" class="back-to-blog"><i class="fas fa-arrow-left"></i> Back to the app</a>
+<article class="blog-post">
+<header class="blog-post-header"><h1 class="blog-post-title">FaceVault: the complete user guide</h1></header>
+<div class="blog-post-content">
+<p>FaceVault finds the faces in your photos, groups look-alikes into people, and lets you name each person once so you can find them everywhere. This guide takes you from the first scan to a tidy, named library. Start with the quick start; the rest goes through each screen. Screens shown are from the Android app; iPhone is the same. The photos in the screens are AI-generated sample images, not real people.</p>
+<nav class="g-toc"><b>In this guide</b><ol>
+<li><a href="#quick-start">Quick start: your first people in 5 minutes</a></li>
+<li><a href="#home">1. Home: your library at a glance</a></li>
+<li><a href="#scan">2. Scan: finding the faces</a></li>
+<li><a href="#naming">3. Naming people</a></li>
+<li><a href="#photos">4. Photos and tagging faces</a></li>
+<li><a href="#people">5. People and the person page</a></li>
+<li><a href="#matches">6. Finding more: deep match and confirm matches</a></li>
+<li><a href="#tidy">7. Tidying up: merge, stop tracking, remove, undo</a></li>
+<li><a href="#plans">8. Free version and full version</a></li>
+<li><a href="#settings">9. Settings and your privacy</a></li>
+<li><a href="#faq">Good to know and troubleshooting</a></li></ol></nav>
+
+<section id="quick-start"><h2>Quick start: your first people in 5 minutes</h2>
+<p>You do not need to set anything up. There is no account to create and nothing to sign in to.</p>
+<ol class="g-steps">
+<li><b>Allow photo access.</b> The first time you open FaceVault it asks to read your photos. It needs this to look for faces. You can allow all photos or only some; FaceVault works with whatever you allow.</li>
+<li><b>Scan.</b> Open the <b>Scan</b> tab and tap <b>Start</b> (later it reads <b>Scan for new photos</b>). A ring shows photos checked, faces found and people discovered. You can leave the screen, pause, or close the app: scanning picks up where it stopped.</li>
+<li><b>Name.</b> When the scan finishes, tap <b>Start naming</b>. FaceVault shows one person at a time, biggest groups first. Type a name, or skip.</li>
+<li><b>Confirm.</b> Open <b>Confirm matches</b> from Home. Strong matches are already ticked. Untick any that are wrong and tap <b>Confirm</b>.</li></ol>
+<div class="g-row"><figure class="g-fig"><img src="../images/facevault/guide/03-scan.webp" alt="1. Scan your library" loading="lazy" width="270"><figcaption>1. Scan your library</figcaption></figure><figure class="g-fig"><img src="../images/facevault/guide/06-person.webp" alt="2. Name a person once" loading="lazy" width="270"><figcaption>2. Name a person once</figcaption></figure><figure class="g-fig"><img src="../images/facevault/guide/09-confirm-matches.webp" alt="3. Confirm matches" loading="lazy" width="270"><figcaption>3. Confirm matches</figcaption></figure><figure class="g-fig"><img src="../images/facevault/guide/01-home.webp" alt="4. See your library" loading="lazy" width="270"><figcaption>4. See your library</figcaption></figure></div>
+<p class="g-note">A few names are enough to get going. Naming the 20 people you see most gives the biggest payoff: each name makes FaceVault better at recognising that person in the rest of your library.</p>
+<h3>The big picture</h3>
+<ol class="g-steps">
+<li><b>Scan</b> finds every face and groups look-alikes into <i>people</i>. They have no names yet.</li>
+<li><b>Name</b> turns a group into a named person.</li>
+<li><b>Confirm</b> adds more faces to people you named, after you check them.</li>
+<li><b>Tidy</b> fixes mistakes: merge duplicates, move wrong faces, remove people you do not need.</li></ol>
+<div class="g-note"><b>The one rule behind everything:</b> automatic matching only ever <i>suggests</i>. Naming, accepting, merging and removing are always your decision, and nearly all of them can be undone. Your original photos are never changed.</div>
+</section>
+
+<section id="home"><h2>1. Home: your library at a glance</h2>
+<div class="g-purpose"><b>Why this step matters</b><p>Home tells you what to do next, so you never have to guess where to go. It only shows information and shortcuts. It never starts a scan by itself.</p></div>
+<div class="g-row"><figure class="g-fig"><img src="../images/facevault/guide/01-home.webp" alt="Home" loading="lazy" width="270"><figcaption>Home</figcaption></figure></div>
+<ul>
+<li><b>Number tiles</b> show photos with faces, people, faces found and how many people are named. Tap a tile to open Photos or People.</li>
+<li><b>Needs you</b> lists the useful next steps, only when they apply: likely matches to confirm, people to name, faces that are not grouped yet, and possible duplicate people to review.</li>
+<li><b>Favourites</b> are people you starred (the &#9734; on their page). They are listed first on Home and on People.</li>
+<li><b>Most photographed</b> shows who appears in the most photos.</li>
+<li><b>Recent photos</b> opens a photo so you can tag its faces.</li></ul>
+</section>
+
+<section id="scan"><h2>2. Scan: finding the faces</h2>
+<div class="g-purpose"><b>Why this step matters</b><p>The scan is the work FaceVault does for you. It reads each photo on your device, finds faces, makes a small face print for each one and groups look-alikes. Everything happens on your phone.</p></div>
+<div class="g-row"><figure class="g-fig"><img src="../images/facevault/guide/03-scan.webp" alt="The Scan tab after a scan" loading="lazy" width="270"><figcaption>The Scan tab after a scan</figcaption></figure></div>
+<h3>Starting, pausing and resuming</h3>
+<ul>
+<li>Tap <b>Scan for new photos</b>. FaceVault checks your library for new and changed photos and processes them in batches.</li>
+<li>Tap <b>Pause</b> to stop for a while, then <b>Resume</b>. <b>Stop</b> ends the run; everything already processed is kept.</li>
+<li>If the app is closed or interrupted, the next scan continues from the next unprocessed photo, not from the start.</li>
+<li>For the fastest scan keep the app open. Large libraries are best scanned while charging.</li></ul>
+<h3>What to scan</h3>
+<p>The <b>What to scan</b> card shows <b>All photos</b>. On Android, tap <b>Choose folders</b> to untick folders you do not want, such as screenshots or memes. Unticking a folder only means it is not scanned; nothing is deleted. On iPhone FaceVault scans what you have allowed it to see.</p>
+<h3>When the scan finishes</h3>
+<p>A summary card says how many photos were checked. If some photos could not be read, tap <b>Try the failed photos again</b>. Under <b>Next: tell me who&rsquo;s who</b> you will see only the steps that apply: <b>Start naming</b>, <b>Review</b> possible duplicate people, and <b>View</b> faces not grouped yet.</p>
+<h3>Scan mode</h3>
+<p>In Settings, <b>Balanced</b>, <b>Fast</b> and <b>Battery Saver</b> change how much work runs at once, not the quality of the results. Fast uses more memory and battery.</p>
+<div class="g-watch"><b>Watch out</b><p>The free version scans your first 100 photos. When it reaches that limit the Scan tab says so and offers the unlock. See <a href="#plans">Free version and full version</a>.</p></div>
+</section>
+
+<section id="naming"><h2>3. Naming people</h2>
+<div class="g-purpose"><b>Why this step matters</b><p>A group of faces is not useful until it has a name. Once you name someone, FaceVault can suggest every other face that looks like them.</p></div>
+<h3>The guided flow: Name people</h3>
+<ol class="g-steps">
+<li>Open it from Home (<b>Name N people</b>) or the Scan tab (<b>Start naming</b>).</li>
+<li>FaceVault shows one person at a time, with the most photographed people first, and a progress bar (&ldquo;3 of 27&rdquo;).</li>
+<li>Type a name. Names you have already used are suggested as you type. If you type a name that already exists, the two groups are joined instead of creating a duplicate.</li>
+<li>Tap <b>See photo</b> if you need more context to recognise the person. Tap <b>Skip</b> to leave someone for later.</li>
+<li>At the end you get a summary: named, joined to an existing person, skipped.</li></ol>
+<h3>Other ways to name</h3>
+<ul><li>Tap a face in any photo (<a href="#photos">Tag faces</a>).</li><li>Open a person on the People tab and type their name on their page.</li></ul>
+<p class="g-note">Not sure who someone is? Skip them. There is no need to name everyone.</p>
+</section>
+
+<section id="photos"><h2>4. Photos and tagging faces</h2>
+<div class="g-row"><figure class="g-fig"><img src="../images/facevault/guide/02-photos.webp" alt="The Photos tab" loading="lazy" width="270"><figcaption>The Photos tab</figcaption></figure><figure class="g-fig"><img src="../images/facevault/guide/05-tag-faces.webp" alt="Tag faces" loading="lazy" width="270"><figcaption>Tag faces</figcaption></figure></div>
+<h3>Browsing photos</h3>
+<ul>
+<li><b>All</b> shows everything, newest first. <b>Date</b> groups photos by day or month (you choose in Settings). A <b>Folders</b> chip appears when your library has more than one folder or album.</li>
+<li>Filter by <b>All</b>, <b>Needs tagging</b> or <b>Tagged</b> to see only photos that still need names.</li>
+<li><b>Choose a photo</b> picks one photo with the system picker. FaceVault keeps a copy of it in its private storage so it can be opened again.</li>
+<li>Photos from folders you hide in the Folders view stay out of that list; this does not change what is scanned.</li></ul>
+<h3>Tag faces in one photo</h3>
+<ol class="g-steps">
+<li>Tap a photo. FaceVault draws a numbered box on every face and selects the first one that needs a name.</li>
+<li>Type a name or tap a suggestion, then tap <b>Save &amp; next</b>. It jumps to the next face, so a group photo is a quick run of taps.</li>
+<li>If FaceVault already guessed who it is (&ldquo;Suggested match &ndash; tap to confirm&rdquo;), saving the same name just confirms it.</li>
+<li>Tap the &#10005; on a face to clear its name. The face itself is never deleted.</li>
+<li><b>Look closer</b> searches again in finer detail to find small or distant faces in a crowd.</li>
+<li><b>Hide faces already named</b> lets you focus on what is left.</li></ol>
+<p>When every face is named, the page shows <b>All faces named</b>. A person can appear only once per photo, so a name already used on one face in the photo is not offered for another.</p>
+</section>
+
+<section id="people"><h2>5. People and the person page</h2>
+<div class="g-row"><figure class="g-fig"><img src="../images/facevault/guide/04-people.webp" alt="The People tab" loading="lazy" width="270"><figcaption>The People tab</figcaption></figure><figure class="g-fig"><img src="../images/facevault/guide/07-person-photos.webp" alt="A person and their photos" loading="lazy" width="270"><figcaption>A person and their photos</figcaption></figure></div>
+<h3>The People tab</h3>
+<p>Every person FaceVault knows about, named or not. At the top are the actions: <b>Merge</b>, <b>Merge history</b>, <b>Stopped tracking</b>, <b>Recently removed</b> and <b>Select</b>. Slim <b>Next steps</b> banners offer naming, confirming and reviewing duplicates when there is something to do. Tap a person to open them. Press and hold a person for quick actions: <b>Merge with&hellip;</b>, <b>Stop tracking</b>, <b>Remove</b>.</p>
+<h3>The person page</h3>
+<ul>
+<li><b>Name and Save</b> at the top, with how many photos and faces they have, and <b>Add to favourites</b>.</li>
+<li><b>Is this them?</b> shows up to ten faces that look <i>least</i> like the rest of the group, the ones most likely to be a mistake. Tap &#10003; to confirm a face or &#10005; to take it out of this person. A removed face is not deleted; it becomes available to group elsewhere.</li>
+<li><b>Find &amp; confirm all their faces</b> opens the full matches workspace (next section).</li>
+<li>Below is every photo this person is in. Tap one to open it.</li></ul>
+</section>
+
+<section id="matches"><h2>6. Finding more: deep match and confirm matches</h2>
+<div class="g-purpose"><b>Why this step matters</b><p>This is where naming pays off. A handful of names can pull in hundreds of faces, and you stay in control by checking them in bulk instead of one popup at a time.</p></div>
+<div class="g-row"><figure class="g-fig"><img src="../images/facevault/guide/08-deep-match.webp" alt="Deep match" loading="lazy" width="270"><figcaption>Deep match</figcaption></figure><figure class="g-fig"><img src="../images/facevault/guide/09-confirm-matches.webp" alt="Confirm matches" loading="lazy" width="270"><figcaption>Confirm matches</figcaption></figure></div>
+<h3>Confirm matches</h3>
+<p>Lists every automatic match to a person you named, grouped by person, strongest group first. Strong matches (80% and up) are pre-ticked. Untick any that are wrong, use <b>Select all</b> or <b>Select none</b> per person, then tap <b>Confirm N faces</b>. Anything left unticked stays for later. Nothing is lost or rejected automatically.</p>
+<h3>Deep match: &ldquo;who is this?&rdquo; for one face</h3>
+<p>Open it from Tag faces. FaceVault ranks the people you named against that face and shows each with a percentage. The best candidate above 50% is pre-selected. Pick someone, or type a new name, tick any similar faces from your list, and tap Confirm. <b>Scan the unmarked faces for more</b> searches every face that has no name yet. If a banner says &ldquo;N more faces look like X&rdquo;, tap <b>Review</b> to jump straight in.</p>
+<h3>Find &amp; confirm all their faces</h3>
+<p>On a person page, this workspace has four tabs:</p>
+<ul>
+<li><b>To confirm</b>: strong matches. <b>Accept all N</b>, or tick some and tap <b>It&rsquo;s X</b>.</li>
+<li><b>Possible</b>: weaker matches (down to 50%). Tick the ones you want; there is no accept-all, because they are less certain.</li>
+<li><b>Confirmed</b>: faces already confirmed. You can <b>Move to another person&hellip;</b> or <b>Remove</b> a face that was wrong.</li>
+<li><b>Not them</b>: faces you rejected for this person. <b>Put back</b> if it was a mistake.</li></ul>
+<p>A face rejected for one person can still be offered to another. If FaceVault cannot link a face at all (for example an upside-down photo), use <b>Add faces by hand&hellip;</b> and tick it.</p>
+<div class="g-calc"><b>What the percentages mean</b><p>They are a similarity scale, not a probability that the match is right. 80% and up is a strong match, 50% to 80% is possible. Even a high score can be wrong, so look at the face before you confirm.</p></div>
+</section>
+
+<section id="tidy"><h2>7. Tidying up: merge, stop tracking, remove, undo</h2>
+<h3>Merging two people who are the same</h3>
+<ol class="g-steps">
+<li>On People tap <b>Merge</b>, tick two or more people, tap <b>Merge</b> and confirm. The named person survives; if only one is named, that name is kept.</li>
+<li>An <b>Undo</b> banner appears right away. Undo restores everyone exactly as before.</li></ol>
+<p><b>Review merges</b> walks through suggested duplicates one at a time, strongest first, labelled <b>Possibly</b>, <b>Likely</b> or <b>Very likely</b>. For each pair choose <b>Same person &ndash; merge</b>, <b>Different people</b> (never suggested again) or <b>Skip for now</b>. FaceVault never suggests two people who appear together in the same photo, or two people you have both named: that is always your call. <b>Merge history</b> lists every merge; use it as a record, and undo from the banner or move individual faces later.</p>
+<h3>Stop tracking someone</h3>
+<p>Hides a person from People, naming and suggestions, but keeps their links, so new photos of them are filed quietly instead of appearing as a new stranger. <b>Stopped tracking</b> lists them with <b>Track again</b>.</p>
+<h3>Remove someone</h3>
+<p>Moves a person to <b>Recently removed</b>, where they wait for 30 days. <b>Restore</b> brings them back exactly; <b>Remove for good</b> deletes them immediately. Your original photos are never touched.</p>
+<h3>Faces not grouped yet</h3>
+<p>Faces seen once, with nobody similar enough to group with. Tap one to open its photo and name it.</p>
+</section>
+
+<section id="plans"><h2>8. Free version and full version</h2>
+<table style="border-collapse:collapse;width:100%;max-width:640px">
+<thead><tr><th style="text-align:left;padding:6px">&nbsp;</th><th style="text-align:left;padding:6px">Free</th><th style="text-align:left;padding:6px">Full</th></tr></thead>
+<tbody>
+<tr><td style="padding:6px">Photos scanned</td><td style="padding:6px">First 100</td><td style="padding:6px">Unlimited</td></tr>
+<tr><td style="padding:6px">People you can open and name</td><td style="padding:6px">The 2 in the most photos</td><td style="padding:6px">Everyone</td></tr>
+<tr><td style="padding:6px">Merge, stop tracking, remove, quick confirm, deep match for everyone</td><td style="padding:6px">No</td><td style="padding:6px">Yes</td></tr>
+<tr><td style="padding:6px">Privacy and offline use</td><td style="padding:6px">Same</td><td style="padding:6px">Same</td></tr></tbody></table>
+<p>Other people are shown blurred with a lock in the free version; tap one to see the unlock screen. The full version is a <b>single one-time purchase</b>: no subscription and no account. Payment goes through the App Store or Google Play. To get it back on a new phone, open <b>Settings</b> or the unlock screen and tap <b>Restore purchase</b>, using the same store account.</p>
+</section>
+
+<section id="settings"><h2>9. Settings and your privacy</h2>
+<div class="g-row"><figure class="g-fig"><img src="../images/facevault/guide/10-settings.webp" alt="Settings" loading="lazy" width="270"><figcaption>Settings</figcaption></figure></div>
+<ul>
+<li><b>Appearance:</b> Dark or Light, and tile size (Small to X-Large) for face and people grids.</li>
+<li><b>Browsing photos:</b> date view as continuous scroll or years, months, days, and group headers by day or by month.</li>
+<li><b>Scan:</b> scan mode and which folders to scan.</li>
+<li><b>Matching:</b> two advanced strictness sliders, one for automatic matches and one for grouping. The defaults suit most libraries, so change them only if you see many wrong or missed matches.</li>
+<li><b>Storage used by FaceVault:</b> the size of the face database, face pictures, photo previews and any photos you picked, with a total.</li>
+<li><b>Rebuild face index:</b> rescans your library from scratch. Use it if groups look wrong after changing strictness.</li>
+<li><b>Delete face recognition data:</b> erases every face picture, face print, name and group. Your original photos are never touched. It cannot be undone.</li></ul>
+<h3>What stays on your device</h3>
+<p>All of it. FaceVault has no account, no ads, no analytics and no crash reporting, and it does not upload your photos, faces or names. For library photos it keeps only a reference and small previews, not the photo. Face data is excluded from device and cloud backups, which also means it is not restored if you change phones: run a scan again and re-enter names. Read the full <a href="../privacy-policy-viewer.html?id=facevault">privacy policy</a>, <a href="../terms-viewer.html?id=facevault">terms of use</a> and <a href="../privacy-policies/facevault-disclaimer.html">disclaimer</a>.</p>
+<div class="g-watch"><b>Please use it responsibly</b><p>FaceVault is for organising your own photos. It is not for identifying people to others, security, surveillance or any decision about a person. Other people appear in your photos, so respect their privacy and the laws that apply to you.</p></div>
+</section>
+
+<section id="faq"><h2>Good to know and troubleshooting</h2>
+<ul>
+<li><b>Is anything uploaded?</b> No. The only internet use is the app store checking or restoring your purchase.</li>
+<li><b>It missed a face.</b> Open the photo and tap <b>Look closer</b>. Very small, blurred or turned-away faces can be missed.</li>
+<li><b>One person is split into several groups.</b> Merge them (People &gt; Merge, or Review merges).</li>
+<li><b>Two different people are in one group.</b> Open the person, go to Find &amp; confirm, then use <b>Not this person</b> or <b>Move to another person&hellip;</b> on the wrong faces.</li>
+<li><b>I named the wrong face.</b> Tap the &#10005; on that face in Tag faces to clear it, or use Undo straight after a bulk action.</li>
+<li><b>Twins and relatives.</b> Look-alikes are the hardest case. Always check before you confirm.</li>
+<li><b>New photos are not showing.</b> Open Scan and tap <b>Scan for new photos</b>.</li>
+<li><b>The scan is slow.</b> Keep the app open and charging, or try Fast mode. Large libraries take time, and you can pause and resume.</li>
+<li><b>I changed phones and my names are gone.</b> Face data is deliberately not backed up. Scan again and re-enter names. Restore your purchase from Settings.</li>
+<li><b>How do I remove everything?</b> Settings &gt; Delete face recognition data, or uninstall the app.</li>
+<li><b>Where do I start if I only have five minutes?</b> Scan, name your top few people, then Confirm matches.</li>
+<li><b>Need help?</b> Email <a href="mailto:yoursimpleapps@gmail.com">yoursimpleapps@gmail.com</a>.</li></ul>
+</section>
+<p class="g-note">FaceVault matches faces by how similar they look and can make mistakes. Please review matches before relying on them.</p>
+</div></article></div></main></div>
+<script>
+(function(){var t=localStorage.getItem('app-theme')||'light';document.documentElement.setAttribute('data-theme',t);
+document.getElementById('themeToggle').addEventListener('click',function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+document.documentElement.setAttribute('data-theme',n);localStorage.setItem('app-theme',n);});})();
+</script>
+</body></html>

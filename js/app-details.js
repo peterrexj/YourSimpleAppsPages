@@ -243,6 +243,7 @@ function renderAppDetails(app) {
       ${app.stores.windows ? `<a href="${app.stores.windows}" target="_blank" class="app-link windows-store"><i class="fab fa-windows"></i> Windows</a>` : ''}
       ${app.guideUrl ? `<a href="${app.guideUrl}" class="app-link guide-link"><i class="fas fa-book-open"></i> User Guide</a>` : ''}
       <button class="privacy-button" id="showPrivacyBtn"><i class="fas fa-shield-alt"></i> Privacy Policy</button>
+      ${app.termsUrl ? `<a href="terms-viewer.html?id=${app.id}" class="app-link guide-link"><i class="fas fa-file-contract"></i> Terms of Use</a>` : ''}
     </div>
     
     <h2>Screenshots</h2>

@@ -11,9 +11,21 @@
       "name": "Loan Affordability Calculator",
       "icon": "images/loanaffordcalc/logo.png",
       "landscapeImage": "images/loanaffordcalc/landscape.png",
-      "shortDescription": "Find out what you can really afford. Enter your loan, income and spending, then test nine what-if scenarios, see a ten-year projection and export a detailed PDF report, all private on your device.",
-      "detailedDescription": "<h3>Know what you can really afford, before you sign</h3><p>Loan Affordability Calculator turns three simple numbers (what the asset costs, your deposit, and your monthly income and spending) into a clear answer: <b>can I afford this, and how much is left each month?</b> Then it lets you test the plan: what if rates rise, what if I pay extra, what if I borrow less.</p><p>It works for a home, a car, a business purchase or any other loan. Everything stays on your device.</p><div style=\"display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:20px 0\"><figure style=\"margin:0;width:200px;text-align:center\"><img src=\"images/loanaffordcalc/guide/11-loan-with-upfront.webp\" alt=\"Your loan and repayment\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:.85rem;opacity:.8\">Your loan and repayment</figcaption></figure><figure style=\"margin:0;width:200px;text-align:center\"><img src=\"images/loanaffordcalc/guide/20-expense-list.webp\" alt=\"Income and spending\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:.85rem;opacity:.8\">Income and spending</figcaption></figure><figure style=\"margin:0;width:200px;text-align:center\"><img src=\"images/loanaffordcalc/guide/25-whatif-answer.webp\" alt=\"The affordability answer\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:.85rem;opacity:.8\">The affordability answer</figcaption></figure><figure style=\"margin:0;width:200px;text-align:center\"><img src=\"images/loanaffordcalc/guide/27-scenario-rate-change.webp\" alt=\"What if rates rise?\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:.85rem;opacity:.8\">What if rates rise?</figcaption></figure></div><h3>How it works</h3><ol><li><b>Set up the loan.</b> Enter the asset value and your deposit and the loan amount follows. Set the interest rate, term and how often you repay (monthly, fortnightly or weekly), and add upfront costs such as legal and bank fees. They are added to the loan, so your deposit stays equal to the money you really have.</li><li><b>Add your budget.</b> Record income from any number of sources, everyday expenses by category, and the running costs you expect once you own the asset. Weekly, fortnightly, monthly and yearly amounts are converted for you.</li><li><b>See the answer.</b> A one-line verdict, the money left each month after the repayment, and the repayment as a share of your income, which is the figure lenders look at.</li><li><b>Ask &ldquo;what if?&rdquo;</b> Test nine scenarios and see exactly what each one changes.</li><li><b>Look ahead.</b> Ten-year income and expense projections and plain-language insights.</li><li><b>Take it with you.</b> Export a detailed PDF report, including the full year-by-year repayment schedule, to keep, print or share.</li></ol><h3>Nine what-if scenarios</h3><ul><li><b>Rate change</b> &ndash; see what a rise or fall in the interest rate does to your repayment and total interest.</li><li><b>Extra repayment</b> &ndash; find out how much time and interest an extra amount each month saves.</li><li><b>Loan term</b> &ndash; compare 20, 25 and 30 years side by side.</li><li><b>Deposit</b> &ndash; see what a bigger or smaller deposit means for the repayment.</li><li><b>Lump sum</b> &ndash; model a bonus or windfall paid onto the loan.</li><li><b>Repayment frequency</b> &ndash; see what fortnightly or weekly payments save.</li><li><b>Offset account</b> &ndash; find out what savings in an offset account are worth.</li><li><b>Stress test</b> &ndash; learn how high rates could climb before the loan stops being affordable.</li><li><b>Combined strategy</b> &ndash; stack several of the above and see the total effect.</li></ul><p>Every figure and every scenario has a plain-language explanation built in, covering what it is, what each number means, and what to watch out for.</p><h3>Made for everyday use</h3><ul><li><b>Private by design:</b> your figures are stored on your device only.</li><li><b>Make it yours:</b> four themes (Dark, Light, Forest, Warm), eight fonts, four text sizes and your own currency.</li><li><b>Fine control:</b> choose how far each &minus; / + tap moves the rate, repayment and other values.</li><li><b>You stay in charge:</b> delete your loan, income or expense data at any time.</li></ul><h3>New to it?</h3><p>The step-by-step guide takes you from the first launch to the exported PDF, with a picture of every screen and an explanation of what each figure means and how it is worked out.</p><p><a class=\"guide-cta\" href=\"guides/loan-affordability-calculator.html\"><b>Read the complete user guide &rarr;</b></a></p><p><i>Estimates only. This app does not provide financial advice, and your lender's figures may differ. Speak to a qualified adviser before you borrow.</i></p>",
-      "features": ["Affordability", "Loan Calculator", "Budgeting", "What-If Scenarios", "Stress Test", "Amortization", "Projection", "PDF Export", "Offset Account", "Themes", "Private"],
+      "shortDescription": "Understand your loan repayments. Enter your loan, income and spending, then test nine what-if scenarios, see a ten-year projection and export a detailed PDF report. Your financial figures stay on your device. Estimates only.",
+      "detailedDescription": "<h3>Understand your loan repayments, before you sign</h3><p>Loan Affordability Calculator turns three simple numbers (what the asset costs, your deposit, and your monthly income and spending) into clear estimates: <b>what would I repay, and how much would be left each month?</b> Then it lets you test the plan: what if rates rise, what if I pay extra, what if I borrow less.</p><p>It works for a home, a car, a business purchase or any other loan. Your financial figures stay on your device. This is a calculator, not a lender or broker: it does not offer, arrange or apply for loans.</p><div style=\"display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:20px 0\"><figure style=\"margin:0;width:200px;text-align:center\"><img src=\"images/loanaffordcalc/guide/11-loan-with-upfront.webp\" alt=\"Your loan and repayment\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:.85rem;opacity:.8\">Your loan and repayment</figcaption></figure><figure style=\"margin:0;width:200px;text-align:center\"><img src=\"images/loanaffordcalc/guide/20-expense-list.webp\" alt=\"Income and spending\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:.85rem;opacity:.8\">Income and spending</figcaption></figure><figure style=\"margin:0;width:200px;text-align:center\"><img src=\"images/loanaffordcalc/guide/25-whatif-answer.webp\" alt=\"Your estimated monthly surplus\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:.85rem;opacity:.8\">Your estimated surplus</figcaption></figure><figure style=\"margin:0;width:200px;text-align:center\"><img src=\"images/loanaffordcalc/guide/27-scenario-rate-change.webp\" alt=\"What if rates rise?\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:.85rem;opacity:.8\">What if rates rise?</figcaption></figure></div><h3>How it works</h3><ol><li><b>Set up the loan.</b> Enter the asset value and your deposit and the loan amount follows. Set the interest rate, term and how often you repay (monthly, fortnightly or weekly), and add upfront costs such as legal and bank fees. They are added to the loan, so your deposit stays equal to the money you really have.</li><li><b>Add your budget.</b> Record income from any number of sources, everyday expenses by category, and the running costs you expect once you own the asset. Weekly, fortnightly, monthly and yearly amounts are converted for you.</li><li><b>See the estimate.</b> A one-line summary, the estimated money left each month after the repayment, and the repayment as a share of your income, which is a figure lenders often look at.</li><li><b>Ask &ldquo;what if?&rdquo;</b> Test nine scenarios and see exactly what each one changes.</li><li><b>Look ahead.</b> Ten-year income and expense projections and plain-language insights.</li><li><b>Take it with you.</b> Export a detailed PDF report, including the full year-by-year repayment schedule, to keep, print or share.</li></ol><h3>Nine what-if scenarios</h3><ul><li><b>Rate change</b> &ndash; see what a rise or fall in the interest rate does to your repayment and total interest.</li><li><b>Extra repayment</b> &ndash; find out how much time and interest an extra amount each month saves.</li><li><b>Loan term</b> &ndash; compare 20, 25 and 30 years side by side.</li><li><b>Deposit</b> &ndash; see what a bigger or smaller deposit means for the repayment.</li><li><b>Lump sum</b> &ndash; model a bonus or windfall paid onto the loan.</li><li><b>Repayment frequency</b> &ndash; see what fortnightly or weekly payments save.</li><li><b>Offset account</b> &ndash; find out what savings in an offset account are worth.</li><li><b>Stress test</b> &ndash; estimate how high rates could climb before the figures you entered run out.</li><li><b>Combined strategy</b> &ndash; stack several of the above and see the total effect.</li></ul><p>Every figure and every scenario has a plain-language explanation built in, covering what it is, what each number means, and what to watch out for.</p><h3>Made for everyday use</h3><ul><li><b>Private by design:</b> your financial figures are stored on your device only. Anonymous crash reports can be switched off in Settings.</li><li><b>Make it yours:</b> four themes (Dark, Light, Forest, Warm), eight fonts, four text sizes and your own currency.</li><li><b>Fine control:</b> choose how far each &minus; / + tap moves the rate, repayment and other values.</li><li><b>You stay in charge:</b> delete your loan, income or expense data at any time.</li></ul><h3>Free and premium</h3><p>Some features are free and some need a one-time premium upgrade, bought through Google Play or the App Store. The store shows the price before you buy.</p><h3>New to it?</h3><p>The step-by-step guide takes you from the first launch to the exported PDF, with a picture of every screen and an explanation of what each figure means and how it is worked out.</p><p><a class=\"guide-cta\" href=\"guides/loan-affordability-calculator.html\"><b>Read the complete user guide &rarr;</b></a></p><p><i>This is a calculator, not a lender or broker. Estimates only: not financial advice, and your lender's figures may differ. Speak to a qualified adviser before you borrow. See the <a href=\"privacy-policies/loanaffordcalc-disclaimer.html\">disclaimer</a>, <a href=\"terms-viewer.html?id=loanaffordcalc\">terms of use</a> and <a href=\"privacy-policy-viewer.html?id=loanaffordcalc\">privacy policy</a>.</i></p>",
+      "features": [
+        "Affordability",
+        "Loan Calculator",
+        "Budgeting",
+        "What-If Scenarios",
+        "Stress Test",
+        "Amortization",
+        "Projection",
+        "PDF Export",
+        "Offset Account",
+        "Themes",
+        "Private"
+      ],
       "screenshots": [
         "images/loanaffordcalc/store/01-afford.jpg",
         "images/loanaffordcalc/store/02-loan.jpg",
@@ -25,6 +37,7 @@
         "images/loanaffordcalc/store/08-schedule.jpg"
       ],
       "privacyPolicyUrl": "privacy-policies/loanaffordcalc-privacy.html",
+      "termsUrl": "privacy-policies/loanaffordcalc-terms.html",
       "guideUrl": "guides/loan-affordability-calculator.html",
       "stores": {
         "ios": "https://apps.apple.com/app/id123456789",
@@ -38,7 +51,7 @@
       "icon": "images/facevault/logo.svg",
       "landscapeImage": "images/facevault/landscape.png",
       "shortDescription": "Find and name the people in your photos. FaceVault groups the faces in your library into people, so you name someone once and find them everywhere. Private: it works fully on your device, with no account and no upload.",
-      "detailedDescription": "<h3>Who is in all those photos?</h3><p>FaceVault finds the faces in your photo library, groups the look-alikes into people, and lets you name each person once. Then tap a name to see every photo they are in.</p><p>Everything happens on your device. There is no account, no cloud and no upload: your photos and the face data stay on your phone.</p><h3>How it works</h3><ol><li><b>Scan.</b> Scan your whole library, or just the folders you choose. Scanning pauses and resumes, and picks up where it left off.</li><li><b>Meet your people.</b> FaceVault finds every face and groups the look-alikes into people.</li><li><b>Name them once.</b> A guided &ldquo;who is this?&rdquo; flow takes you through one person at a time, or tap a face in any photo to name it. Names you have used before are suggested as you type.</li><li><b>Find more.</b> Deep match shows faces that look like someone you named. Strong matches are ticked for you and you decide what to add. Confirm likely matches in one tap.</li><li><b>Tidy up.</b> Merge two people who turn out to be the same person, and stop tracking or remove many people at once.</li></ol><h3>Built for big libraries</h3><ul><li>Handles thousands of photos and faces</li><li>Photos, people and faces load as you scroll</li><li>Copies of the same picture are recognised and handled automatically</li><li>Dark and light themes</li></ul><h3>Free to try, unlock once</h3><p>The free version scans your first 100 photos and lets you name and manage the 2 people who appear most. One in-app purchase unlocks your whole library and everyone in it: no subscription, no account. &ldquo;Restore purchase&rdquo; brings it back on a new phone.</p><h3>Private by design</h3><ul><li>Works offline. Your photos and face data never leave your device</li><li>No account, no ads, no tracking</li><li>Delete all face data at any time in Settings</li><li>Your photos are never copied or changed</li></ul><p><i>FaceVault matches faces by how similar they look. It can make mistakes, so please review matches before relying on them. It is not for identifying people, security or legal use. See the <a href=\"privacy-policies/facevault-disclaimer.html\">disclaimer</a>.</i></p>",
+      "detailedDescription": "<h3>Who is in all those photos?</h3><p>FaceVault finds the faces in your photo library, groups the look-alikes into people, and lets you name each person once. Then tap a name to see every photo they are in.</p><p>Everything happens on your device. There is no account, no cloud and no upload: your photos and the face data stay on your phone.</p><div style=\"display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:20px 0\"><figure style=\"margin:0;width:200px;text-align:center\"><img src=\"images/facevault/guide/01-home.webp\" alt=\"Your library at a glance\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:.85rem;opacity:.8\">Your library at a glance</figcaption></figure><figure style=\"margin:0;width:200px;text-align:center\"><img src=\"images/facevault/guide/05-tag-faces.webp\" alt=\"Tag the faces in a photo\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:.85rem;opacity:.8\">Tag the faces in a photo</figcaption></figure><figure style=\"margin:0;width:200px;text-align:center\"><img src=\"images/facevault/guide/06-person.webp\" alt=\"Everything about one person\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:.85rem;opacity:.8\">Everything about one person</figcaption></figure><figure style=\"margin:0;width:200px;text-align:center\"><img src=\"images/facevault/guide/09-confirm-matches.webp\" alt=\"Confirm likely matches in one tap\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:.85rem;opacity:.8\">Confirm likely matches in one tap</figcaption></figure></div><h3>How it works</h3><ol><li><b>Scan.</b> Scan your whole library, or just the folders you choose. Scanning pauses and resumes, and picks up where it left off.</li><li><b>Meet your people.</b> FaceVault finds every face and groups the look-alikes into people.</li><li><b>Name them once.</b> A guided &ldquo;who is this?&rdquo; flow takes you through one person at a time, or tap a face in any photo to name it. Names you have used before are suggested as you type.</li><li><b>Find more.</b> Deep match shows faces that look like someone you named. Strong matches are ticked for you and you decide what to add. Confirm likely matches in one tap.</li><li><b>Tidy up.</b> Merge two people who turn out to be the same person, and stop tracking or remove many people at once. Merges and moves can be undone.</li></ol><h3>You stay in charge</h3><ul><li>Automatic matching only ever <i>suggests</i>. Nothing is named, merged or removed until you say so</li><li>Undo for merges, accepted matches and moves, and a merge history</li><li>Removed people wait in &ldquo;Recently removed&rdquo; for 30 days before they are deleted for good</li><li>Mark favourites, and see who is photographed most on the Home screen</li></ul><h3>Built for big libraries</h3><ul><li>Handles thousands of photos and faces</li><li>Browse photos by date or by folder; photos, people and faces load as you scroll</li><li>Copies of the same picture are recognised and handled automatically</li><li>Choose a scan mode (Balanced, Fast or Battery Saver) and your tile size</li><li>Dark and light themes</li></ul><h3>Free to try, unlock once</h3><p>The free version scans your first 100 photos and lets you name and manage the 2 people who appear most. One in-app purchase unlocks your whole library and everyone in it: no subscription, no account. &ldquo;Restore purchase&rdquo; brings it back on a new phone.</p><h3>Private by design</h3><ul><li>Works offline. Your photos and face data never leave your device</li><li>No account, no ads, no tracking, no analytics</li><li>Face data is kept out of device and cloud backups</li><li>Delete all face data at any time in Settings</li><li>Your photos are never changed, moved or deleted</li></ul><p><b>Available for:</b> Android and iPhone.</p><p>New to FaceVault? Read the <a href=\"guides/facevault.html\">user guide</a>.</p><p><i>FaceVault matches faces by how similar they look. It can make mistakes, so please review matches before relying on them. It is not for identifying people, security or legal use. See the <a href=\"privacy-policies/facevault-disclaimer.html\">disclaimer</a> and the <a href=\"terms-viewer.html?id=facevault\">terms of use</a>.</i></p>",
       "features": [
         "Face Grouping",
         "People",
@@ -50,8 +63,20 @@
         "No Account",
         "Themes"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "images/facevault/guide/01-home.webp",
+        "images/facevault/guide/02-photos.webp",
+        "images/facevault/guide/03-scan.webp",
+        "images/facevault/guide/04-people.webp",
+        "images/facevault/guide/05-tag-faces.webp",
+        "images/facevault/guide/06-person.webp",
+        "images/facevault/guide/08-deep-match.webp",
+        "images/facevault/guide/09-confirm-matches.webp",
+        "images/facevault/guide/10-settings.webp"
+      ],
       "privacyPolicyUrl": "privacy-policies/facevault-privacy.html",
+      "termsUrl": "privacy-policies/facevault-terms.html",
+      "guideUrl": "guides/facevault.html",
       "stores": {
         "ios": null,
         "android": null,
@@ -60,12 +85,19 @@
     },
     {
       "id": "popes",
-      "name": "Popes of the Cathloic Church",
+      "name": "Popes of the Catholic Church",
       "icon": "images/popes/popes-logo.png",
       "landscapeImage": "images/popes/popes-landscape.png",
       "shortDescription": "Comprehensive list of Papacy and Popes of the Catholic Church.",
       "detailedDescription": "<div>\n    <h1>Discover the lives of all Catholic popes</h1>\n    <p>A rich, searchable app with biographies, images, and history, all in one place! Perfect for history enthusiasts and students.</p>\n\n    <h2>Explore the Rich History of the Catholic Papacy</h2>\n    <p>The Popes app offers an in-depth exploration of the Catholic Church's papal history, providing a comprehensive, easy-to-navigate collection of all popes throughout the centuries. Organized chronologically, this app enables you to search by name or browse by the century, offering a unique way to learn about the Church’s remarkable legacy through its leaders.</p>\n    <p>Each entry provides an extensive profile, detailing not only the essential dates and milestones of each pope’s papacy but also insightful narratives about their lives, contributions, and challenges. Dive into the lives of historical figures, from the early Church martyrs to reformers, scholars, and visionaries who have shaped the Catholic faith across generations.</p>\n\n    <h2>Features:</h2>\n    <ul>\n        <li><strong>Detailed Biographies:</strong> Each pope’s profile is packed with fascinating details about their journey, major accomplishments, and the historical context of their tenure.</li>\n        <li><strong>Century-by-Century Organization:</strong> Discover how the papacy evolved over time, from the ancient world to the modern era, with the option to explore by century.</li>\n        <li><strong>Powerful Search Functionality:</strong> Easily find specific popes by name, making the app ideal for quick reference or in-depth study.</li>\n        <li><strong>Rich Visual Content:</strong> Browse through relevant images that enhance each entry, bringing historical settings, artifacts, and notable events to life.</li>\n        <li><strong>Educational and Accessible:</strong> Perfect for students, researchers, and anyone with a passion for history or the Catholic Church.</li>\n    </ul>\n\n    <p>Whether you’re a history enthusiast, a student of religion, or simply curious about the lives of these influential leaders, the Popes app is a beautifully crafted, informative guide to the rich tapestry of the Catholic papacy. Discover the stories behind the men who have led the Church for nearly two thousand years, and gain a deeper appreciation for their lasting impact on faith, culture, and history.</p>\n</div>",
-      "features": ["Referece", "Education", "Catholic", "Popes", "Church", "History"],
+      "features": [
+        "Reference",
+        "Education",
+        "Catholic",
+        "Popes",
+        "Church",
+        "History"
+      ],
       "screenshots": [
         "images/popes/screenshots/iphone/Screenshot 1.png",
         "images/popes/screenshots/iphone/Screenshot 2.png",
@@ -110,9 +142,10 @@
       ],
       "stores": {
         "ios": "https://apps.apple.com/us/app/popes-of-the-catholic-church/id6471321897",
-        "android": "https://play.google.com/store/apps/details?id=com.company.app2",
+        "android": "https://play.google.com/store/apps/details?id=com.pj.popesofchurch",
         "windows": "https://www.microsoft.com/store/apps/app2"
-      }
+      },
+      "termsUrl": "privacy-policies/popes-terms.html"
     },
     {
       "id": "saints",
@@ -121,7 +154,11 @@
       "landscapeImage": "images/saints/saints-landscape.png",
       "shortDescription": "A secure and user-friendly application for managing your personal information.",
       "detailedDescription": "App3 provides bank-level security for your sensitive information. With end-to-end encryption and biometric authentication, your data remains protected while still being easily accessible when you need it.",
-      "features": ["Security", "Encryption", "Biometrics"],
+      "features": [
+        "Security",
+        "Encryption",
+        "Biometrics"
+      ],
       "screenshots": [
         "images/app3-screenshot1.png",
         "images/app3-screenshot2.png",
@@ -138,9 +175,10 @@
       ],
       "stores": {
         "ios": "https://apps.apple.com/us/app/catholic-saints-blessed/id6470120151",
-        "android": "https://play.google.com/store/apps/details?id=com.company.app3",
+        "android": "https://play.google.com/store/apps/details?id=com.pj.christiancatholicsaints",
         "windows": null
-      }
+      },
+      "termsUrl": "privacy-policies/saints-terms.html"
     },
     {
       "id": "country",
@@ -149,7 +187,11 @@
       "landscapeImage": "images/country/country-landscape.png",
       "shortDescription": "An entertainment application that provides immersive experiences for users of all ages.",
       "detailedDescription": "App4 transforms how you experience digital entertainment with cutting-edge AR/VR technology. Connect with friends, explore virtual worlds, and enjoy content in ways you never thought possible.",
-      "features": ["Entertainment", "AR/VR", "Social"],
+      "features": [
+        "Entertainment",
+        "AR/VR",
+        "Social"
+      ],
       "screenshots": [
         "images/app4-screenshot1.png",
         "images/app4-screenshot2.png",
@@ -179,9 +221,10 @@
       ],
       "stores": {
         "ios": "https://apps.apple.com/us/app/country-insights/id6472267884",
-        "android": "https://play.google.com/store/apps/details?id=com.company.app4",
+        "android": "https://play.google.com/store/apps/details?id=com.pj.countries",
         "windows": "https://www.microsoft.com/store/apps/app4"
-      }
+      },
+      "termsUrl": "privacy-policies/country-terms.html"
     },
     {
       "id": "leaders",
@@ -190,7 +233,11 @@
       "landscapeImage": "images/leaders/leaders-landscape.png",
       "shortDescription": "An innovative solution for managing your daily activities and enhancing productivity.",
       "detailedDescription": "App5 brings organization to your daily life with smart scheduling, reminders, and AI-powered suggestions. Stay on top of your commitments and never miss an important event again.",
-      "features": ["Lifestyle", "AI-powered", "Offline Mode"],
+      "features": [
+        "Lifestyle",
+        "AI-powered",
+        "Offline Mode"
+      ],
       "screenshots": [
         "images/app5-screenshot1.png",
         "images/app5-screenshot2.png"
@@ -206,8 +253,470 @@
       ],
       "stores": {
         "ios": "https://apps.apple.com/us/app/world-leaders-hub/id6505108906",
-        "android": "https://play.google.com/store/apps/details?id=com.company.app2",
+        "android": "https://play.google.com/store/apps/details?id=com.pj.worldleadershub",
         "windows": "https://www.microsoft.com/store/apps/app2"
+      },
+      "termsUrl": "privacy-policies/leaders-terms.html"
+    },
+    {
+      "id": "clearout",
+      "name": "Clearout: Duplicate Finder",
+      "icon": "images/clearout/logo.png",
+      "landscapeImage": "images/clearout/landscape.png",
+      "shortDescription": "Free up space and tidy files. Find duplicate files and look-alike photos, see what is using your storage, sort folders by date and convert images, all on your device. No account, nothing uploaded.",
+      "detailedDescription": "<h3>Win back storage and keep your files in order</h3><p>Clearout finds duplicate files and look-alike photos, shows exactly what is taking up space, sorts messy folders by date and converts images in batches. It all runs on your device, with no account and nothing uploaded.</p><h3>Find duplicates, step by step</h3><ul><li>Pick one or more folders</li><li>Compare everything, or just pictures, documents, video, audio or archives</li><li>Look for identical copies, or similar pictures that are resized, re-saved or edited</li><li>Review each group, keep the one you want, and let Smart select choose the rest</li><li>Nothing is deleted until you choose files and tap Delete selected</li></ul><h3>See what is using your space</h3><ul><li>A folder tree with sizes, so you can drill down to the culprit</li><li>The largest files, ready to review</li><li>A chart of space by file type</li></ul><h3>Tidy by date</h3><ul><li>Sort the files in a folder into dated folders, by the date each file was last changed</li><li>Moves are logged in Activity, where they can be undone</li></ul><h3>Convert images</h3><ul><li>Convert between JPG, PNG, BMP, GIF and WEBP, one picture or a whole batch</li><li>Set the quality and the size</li></ul><h3>Know your device</h3><ul><li>System Pulse shows live CPU and memory use, storage, network speed, and hardware and software details</li></ul><h3>Private by design</h3><ul><li>No account, no ads, no tracking</li><li>Your files are never uploaded. Clearout works on your device only</li><li>Five colour themes and adjustable text size</li></ul><p><b>Available for:</b> Android and Mac.</p><p>See the <a href=\"privacy-policies/clearout-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Duplicate Finder",
+        "Disk Analyzer",
+        "Storage",
+        "Date Sorter",
+        "Image Converter",
+        "System Info",
+        "Offline",
+        "Private",
+        "No Account",
+        "Themes"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/clearout-privacy.html",
+      "termsUrl": "privacy-policies/clearout-terms.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "keypin",
+      "name": "KeyPin: Password Vault",
+      "icon": "images/keypin/logo.png",
+      "landscapeImage": "images/keypin/landscape.png",
+      "shortDescription": "Encrypted, private passwords. Keep your logins in one vault protected by a passphrase only you know, unlock with fingerprint or face, and optionally sync through your own OneDrive or Google Drive. No KeyPin account.",
+      "detailedDescription": "<h3>Your logins in one private vault</h3><p>KeyPin keeps your logins in one private vault. You choose a passphrase that only you know, and your stored passwords are encrypted with it on your device. There is no KeyPin account, no ads and no tracking.</p><h3>Your passphrase is the key</h3><ul><li>Passwords are encrypted with AES-256, using a key made from your passphrase</li><li>A strength meter helps you choose a good passphrase when you set up</li><li>Forgot your passphrase? The recovery key you save at set-up lets you choose a new one. Without it, nobody can open your vault, including us</li></ul><h3>Quick, locked unlock</h3><ul><li>Unlock with your fingerprint or face, where your device supports it</li><li>The vault locks itself after the time you choose</li></ul><h3>Keep everything together</h3><ul><li>Store the site or app, the username, the password, the web address and notes</li><li>Organise by owner and category, so a family or a business stays tidy</li><li>Search, view, edit and copy a password in a tap</li></ul><h3>Optional sync, your cloud</h3><ul><li>Back up and sync through your own OneDrive or Google Drive</li><li>Sync is optional. The vault works fully without it</li></ul><h3>Private by design</h3><ul><li>No KeyPin account, no ads, no tracking</li><li>Five colour themes and adjustable text size</li></ul><p><b>Available for:</b> Android, iOS, Mac and Windows.</p><p>See the <a href=\"privacy-policies/keypin-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Password Manager",
+        "Passphrase",
+        "AES-256",
+        "Biometric Unlock",
+        "Auto-Lock",
+        "OneDrive Sync",
+        "Google Drive Sync",
+        "Private",
+        "No Account",
+        "Themes"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/keypin-privacy.html",
+      "termsUrl": "privacy-policies/keypin-terms.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "daybook",
+      "name": "Daybook: Diary & Reminders",
+      "icon": "images/daybook/logo.png",
+      "landscapeImage": "images/daybook/landscape.png",
+      "shortDescription": "Journal and never miss a date. Write diary entries, set one-off, monthly or yearly reminders, and get a notification when it is time. Your entries stay on your device, with optional sync to your own cloud.",
+      "detailedDescription": "<h3>One calm place for what you want to remember</h3><p>Daybook gives you one calm place for the things you want to remember and the things you must not forget. Write diary entries, set reminders for dates and deadlines, and get a notification when it is time. There are no ads and no tracking.</p><h3>A diary you own</h3><ul><li>Write entries any time and find them again with search</li><li>See how much you have written this week and this month</li><li>Your entries stay on your device</li></ul><h3>Reminders that fit real life</h3><ul><li>One-off, monthly or yearly reminders for events, bills, birthdays and anniversaries</li><li>Filter by overdue, today, the next 7, 30 or 90 days, or all</li><li>A calendar view shows what is coming up</li><li>A notification reminds you when it is due</li></ul><h3>Your day at a glance</h3><ul><li>The home screen shows overdue, due today and coming this week</li><li>Jump straight to a new entry or a new reminder</li></ul><h3>Optional sync, your cloud</h3><ul><li>Back up and sync through your own OneDrive or Google Drive</li><li>Sync is optional. Daybook works fully without it</li></ul><h3>Private by design</h3><ul><li>No account with us, no ads, no tracking</li><li>Five colour themes and adjustable text size</li></ul><p><b>Available for:</b> Android, iOS, Mac and Windows (notifications are not available on Windows).</p><p>See the <a href=\"privacy-policies/daybook-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Diary",
+        "Journal",
+        "Reminders",
+        "Calendar",
+        "Notifications",
+        "Birthdays",
+        "OneDrive Sync",
+        "Google Drive Sync",
+        "Private",
+        "Themes"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/daybook-privacy.html",
+      "termsUrl": "privacy-policies/daybook-terms.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "echogrid",
+      "name": "EchoGrid: Idle Grid Strategy",
+      "icon": "images/echogrid/logo.png",
+      "landscapeImage": "images/echogrid/landscape.png",
+      "shortDescription": "Build, loop, upgrade, repeat. A quick strategy game about building a small energy grid, collecting energy and spending Shards on permanent upgrades. No ads, no accounts, no purchases, plays fully offline.",
+      "detailedDescription": "<h3>Build a small energy grid that runs on a loop</h3><p>EchoGrid is a quick strategy game about building a small energy grid that runs on a loop. Place your tiles, watch the energy flow until the timer runs out, then spend your Shards on permanent upgrades and go again. A run takes only a few minutes.</p><h3>How it plays</h3><ul><li>Place Generators, Relays, Collectors and Memory Nodes on the board</li><li>Energy flows through your grid until the run ends</li><li>Collected energy becomes score, and score becomes Shards</li><li>Spend Shards on permanent upgrades, and unlock more as you go</li></ul><h3>Easy to start, hard to master</h3><ul><li>Short runs that fit a spare few minutes</li><li>A new layout to plan every time</li><li>Pause whenever you need to</li></ul><h3>Private and peaceful</h3><ul><li>No ads, no accounts, no purchases</li><li>Plays fully offline</li><li>Sound and vibration can be switched off in Settings</li><li>You can reset your progress at any time</li></ul><p><b>Available for:</b> Android, iOS, Mac and Windows.</p><p>See the <a href=\"privacy-policies/echogrid-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Strategy",
+        "Idle",
+        "Puzzle",
+        "Offline",
+        "No Ads",
+        "No Purchases",
+        "Upgrades",
+        "Casual"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/echogrid-privacy.html",
+      "termsUrl": "privacy-policies/echogrid-terms.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      },
+      "guideUrl": "guides/echogrid.html"
+    },
+    {
+      "id": "loopstack",
+      "name": "LoopStack: Falling Block Puzzle",
+      "icon": "images/loopstack/logo.png",
+      "landscapeImage": "images/loopstack/landscape.png",
+      "shortDescription": "Slide, rotate and drop blocks to clear rows, or try Shiftfall, where the whole stack loops one lane every few pieces. No ads, no accounts, no purchases, plays fully offline.",
+      "detailedDescription": "<h3>The falling-block classic, with a loop</h3><p>LoopStack is a smooth, modern falling-block puzzle. Slide, rotate and drop pieces to make full rows. Play Classic, or try <b>Shiftfall</b>, where every few pieces the whole stack wraps one lane to the left and your plans have to loop with it.</p><h3>How it plays</h3><ul><li>Ghost piece, hold slot and a three-piece preview</li><li>Fair 7-bag pieces, so no long droughts</li><li>Swipe or use the buttons: both work</li><li>Levels speed up as you clear rows</li></ul><h3>Private and peaceful</h3><ul><li>No ads, no accounts, no purchases</li><li>Plays fully offline</li><li>Pauses automatically when you leave</li></ul><p><b>Available for:</b> Android, iOS, Mac and Windows.</p><p>See the <a href=\"privacy-policies/loopstack-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Puzzle",
+        "Arcade",
+        "Offline",
+        "No Ads",
+        "No Purchases",
+        "Casual",
+        "Classic"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/loopstack-privacy.html",
+      "termsUrl": "privacy-policies/loopstack-terms.html",
+      "guideUrl": "guides/loopstack.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "lexibloom",
+      "name": "LexiBloom: Daily Word Game",
+      "icon": "images/lexibloom/logo.png",
+      "landscapeImage": "images/lexibloom/landscape.png",
+      "shortDescription": "A new word to crack every day, plus Easy, Medium and Hard practice. Build your streak and share a spoiler-free result. No ads, no accounts, no purchases, plays fully offline.",
+      "detailedDescription": "<h3>A new word to crack every day</h3><p>LexiBloom is a word-guessing game. Everyone gets the same <b>Today's Bloom</b> each day: build your streak and share a spoiler-free result with friends. Want more? Practise on Easy, Medium and Hard with nearly two thousand words that do not repeat.</p><h3>How it plays</h3><ul><li>Green, yellow and grey clues after every guess</li><li>Three difficulty levels: 4, 5, and 6 to 7 letters</li><li>Optional Hard mode rules for the real challenge</li><li>Stats, streaks and a guess-distribution chart</li></ul><h3>Private and peaceful</h3><ul><li>No ads, no accounts, no purchases</li><li>Plays fully offline</li><li>Your stats stay on your device</li></ul><p><b>Available for:</b> Android, iOS, Mac and Windows.</p><p>See the <a href=\"privacy-policies/lexibloom-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Word",
+        "Puzzle",
+        "Daily",
+        "Offline",
+        "No Ads",
+        "No Purchases",
+        "Casual",
+        "Streaks"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/lexibloom-privacy.html",
+      "termsUrl": "privacy-policies/lexibloom-terms.html",
+      "guideUrl": "guides/lexibloom.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "dinosaurs",
+      "name": "Dinosaurs Encyclopedia & Quiz",
+      "icon": "images/dinosaurs/logo.png",
+      "landscapeImage": "images/dinosaurs/landscape.png",
+      "shortDescription": "Explore 1,700+ dinosaurs with family facts, search and a built-in quiz.",
+      "detailedDescription": "<h3>Every dinosaur genus in one pocket encyclopedia.</h3><p>Browse more than 1,700 dinosaur genera, see how each one is classified, save favourites and test yourself with a quiz. The text works offline.</p><h3>What you get</h3><ul><li>Over 1,700 dinosaur genera, A to Z</li><li>Search by name in a tap</li><li>Classification at a glance: family, superfamily, subfamily and clade</li><li>A readable summary of each dinosaur taken from its Wikipedia article</li><li>Pictures and details laid out for phone and tablet</li><li>Save favourites and pick up where you left off</li><li>Questions built from the real data, such as \"Which family does Zuul belong to?\"</li><li>Multiple choice, instant feedback, a fresh question every time</li></ul><h3>Simple and private</h3><ul><li>No accounts and no sign-in</li><li>Your favourites and quiz results stay on your device</li><li>Text works offline; pictures download when you are online</li><li>Free, with ads from Google</li></ul><p><b>Available for:</b> Android and iOS.</p><p><i>Article text and facts come from Wikipedia and are available under the Creative Commons Attribution-ShareAlike licence. This app is not affiliated with or endorsed by Wikipedia or the Wikimedia Foundation.</i></p><p>See the <a href=\"privacy-policies/dinosaurs-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Reference",
+        "Education",
+        "Quiz",
+        "Offline text",
+        "Free with ads",
+        "Dinosaur",
+        "Dino",
+        "Jurassic"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/dinosaurs-privacy.html",
+      "termsUrl": "privacy-policies/dinosaurs-terms.html",
+      "guideUrl": "guides/dinosaurs.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "dogs",
+      "name": "Dog Breeds Encyclopedia",
+      "icon": "images/dogs/logo.png",
+      "landscapeImage": "images/dogs/landscape.png",
+      "shortDescription": "Compare 600 dog breeds: origin, size, coat and more. Includes a breed quiz.",
+      "detailedDescription": "<h3>Every dog breed, one tap away.</h3><p>Discover 600 dog breeds, from recognised favourites to extinct ones. See origin, height, weight and coat, save favourites and play the breed quiz.</p><h3>What you get</h3><ul><li>About 600 breeds, recognised and extinct</li><li>Origin, height, weight, coat and colours</li><li>Other names and kennel club recognition where known</li><li>Filter between recognised and extinct breeds</li><li>Search by breed name</li><li>Save favourites to build your own shortlist</li><li>Where is this breed from? How big does it grow?</li><li>Questions generated from the breed data</li></ul><h3>Simple and private</h3><ul><li>No accounts and no sign-in</li><li>Your favourites and quiz results stay on your device</li><li>Text works offline; pictures download when you are online</li><li>Free, with ads from Google</li></ul><p><b>Available for:</b> Android and iOS.</p><p><i>Article text and facts come from Wikipedia and are available under the Creative Commons Attribution-ShareAlike licence. This app is not affiliated with or endorsed by Wikipedia or the Wikimedia Foundation.</i></p><p>See the <a href=\"privacy-policies/dogs-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Reference",
+        "Education",
+        "Quiz",
+        "Offline text",
+        "Free with ads",
+        "Puppy",
+        "Pet",
+        "Canine"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/dogs-privacy.html",
+      "termsUrl": "privacy-policies/dogs-terms.html",
+      "guideUrl": "guides/dogs.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "space",
+      "name": "Space & Solar System",
+      "icon": "images/space/logo.png",
+      "landscapeImage": "images/space/landscape.png",
+      "shortDescription": "Planets, moons, stars, constellations and space telescopes, with a quiz.",
+      "detailedDescription": "<h3>The Solar System and beyond, in your pocket.</h3><p>Explore 400 objects in space: the Sun and planets, dwarf planets, moons, the 88 constellations, the brightest stars and space telescopes. Includes a quiz.</p><h3>What you get</h3><ul><li>The Sun, planets, dwarf planets and moons</li><li>Orbit, radius, mass and discovery details</li><li>All 88 constellations with meaning, genitive form and brightest star</li><li>The brightest stars with spectral type and distance</li><li>Space telescopes from Hubble to the newest observatories</li><li>Who discovered it? Which constellation is it in?</li><li>Ten question types built from real data</li></ul><h3>Simple and private</h3><ul><li>No accounts and no sign-in</li><li>Your favourites and quiz results stay on your device</li><li>Text works offline; pictures download when you are online</li><li>Free, with ads from Google</li></ul><p><b>Available for:</b> Android and iOS.</p><p><i>Article text and facts come from Wikipedia and are available under the Creative Commons Attribution-ShareAlike licence. This app is not affiliated with or endorsed by Wikipedia or the Wikimedia Foundation.</i></p><p>See the <a href=\"privacy-policies/space-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Reference",
+        "Education",
+        "Quiz",
+        "Offline text",
+        "Free with ads",
+        "Astronomy",
+        "Solar System",
+        "Constellations"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/space-privacy.html",
+      "termsUrl": "privacy-policies/space-terms.html",
+      "guideUrl": "guides/space.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "battles",
+      "name": "World History: Famous Battles",
+      "icon": "images/battles/logo.png",
+      "landscapeImage": "images/battles/landscape.png",
+      "shortDescription": "About 700 famous battles, sieges and campaigns with dates, results and a quiz.",
+      "detailedDescription": "<h3>Seven hundred battles. Every era.</h3><p>Explore about 700 battles, sieges, campaigns, naval battles and raids from every era. See date, location, result and casualties, then test your history.</p><h3>What you get</h3><ul><li>About 700 battles, sieges, campaigns, naval battles and raids</li><li>Grouped so you can jump to the type you want</li><li>Date, location, result, combatants and casualties</li><li>A readable summary from each Wikipedia article</li><li>Who won? Where was it fought? When did it happen?</li><li>Questions built from the battle data</li></ul><h3>Simple and private</h3><ul><li>No accounts and no sign-in</li><li>Your favourites and quiz results stay on your device</li><li>Text works offline; pictures download when you are online</li><li>Free, with ads from Google</li></ul><p><b>Available for:</b> Android and iOS.</p><p><i>Article text and facts come from Wikipedia and are available under the Creative Commons Attribution-ShareAlike licence. This app is not affiliated with or endorsed by Wikipedia or the Wikimedia Foundation.</i></p><p>See the <a href=\"privacy-policies/battles-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Reference",
+        "Education",
+        "Quiz",
+        "Offline text",
+        "Free with ads",
+        "History",
+        "Battle",
+        "War"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/battles-privacy.html",
+      "termsUrl": "privacy-policies/battles-terms.html",
+      "guideUrl": "guides/battles.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "ancient",
+      "name": "Ancient Civilizations",
+      "icon": "images/ancient/logo.png",
+      "landscapeImage": "images/ancient/landscape.png",
+      "shortDescription": "57 ancient civilizations with capital, era, government, religion and a quiz.",
+      "detailedDescription": "<h3>Fifty-seven civilizations from Sumer to the Andes.</h3><p>Journey through 57 ancient civilizations, from Sumer and Egypt to Greece, Rome, the Maya and the Han. See capitals, eras, governments and beliefs.</p><h3>What you get</h3><ul><li>57 civilizations grouped by region: Mesopotamia, Egypt, the Mediterranean, Asia, the Americas and Europe</li><li>Capital, era, government and religion</li><li>A summary of each civilization from its Wikipedia article</li><li>Save favourites for revision</li><li>Where was the capital? What was the government?</li><li>Questions built from the data</li></ul><h3>Simple and private</h3><ul><li>No accounts and no sign-in</li><li>Your favourites and quiz results stay on your device</li><li>Text works offline; pictures download when you are online</li><li>Free, with ads from Google</li></ul><p><b>Available for:</b> Android and iOS.</p><p><i>Article text and facts come from Wikipedia and are available under the Creative Commons Attribution-ShareAlike licence. This app is not affiliated with or endorsed by Wikipedia or the Wikimedia Foundation.</i></p><p>See the <a href=\"privacy-policies/ancient-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Reference",
+        "Education",
+        "Quiz",
+        "Offline text",
+        "Free with ads",
+        "History",
+        "Civilization",
+        "Greece"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/ancient-privacy.html",
+      "termsUrl": "privacy-policies/ancient-terms.html",
+      "guideUrl": "guides/ancient.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "scientists",
+      "name": "Famous Scientists & Inventors",
+      "icon": "images/scientists/logo.png",
+      "landscapeImage": "images/scientists/landscape.png",
+      "shortDescription": "Over 4,000 scientists and inventors: what they are known for, where they worked.",
+      "detailedDescription": "<h3>Four thousand scientists and inventors, one app.</h3><p>Meet more than 4,000 inventors, physicists, chemists, mathematicians, astronomers and biologists. See what each is known for, awards and education.</p><h3>What you get</h3><ul><li>Over 4,000 people across six fields: inventors, physicists, chemists, mathematicians, astronomers and biologists</li><li>Search by name</li><li>Known for, born, died, education, workplaces, awards and advisors</li><li>A readable biography summary</li><li>What is this person known for? Where were they educated? Who was their doctoral advisor?</li><li>Ten question types</li></ul><h3>Simple and private</h3><ul><li>No accounts and no sign-in</li><li>Your favourites and quiz results stay on your device</li><li>Text works offline; pictures download when you are online</li><li>Free, with ads from Google</li></ul><p><b>Available for:</b> Android and iOS.</p><p><i>Article text and facts come from Wikipedia and are available under the Creative Commons Attribution-ShareAlike licence. This app is not affiliated with or endorsed by Wikipedia or the Wikimedia Foundation.</i></p><p>See the <a href=\"privacy-policies/scientists-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Reference",
+        "Education",
+        "Quiz",
+        "Offline text",
+        "Free with ads",
+        "Scientist",
+        "Inventor",
+        "Physics"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/scientists-privacy.html",
+      "termsUrl": "privacy-policies/scientists-terms.html",
+      "guideUrl": "guides/scientists.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "heritage",
+      "name": "World Heritage Sites",
+      "icon": "images/heritage/logo.png",
+      "landscapeImage": "images/heritage/landscape.png",
+      "shortDescription": "Over 1,200 UNESCO World Heritage Sites by country, year and type. Has a quiz.",
+      "detailedDescription": "<h3>Every UNESCO World Heritage Site in one list.</h3><p>Discover more than 1,200 UNESCO World Heritage Sites: cultural, natural and mixed. See country, year of inscription and category, and try the quiz.</p><h3>What you get</h3><ul><li>Over 1,200 sites, with the ones in danger one tap away</li><li>Country, category and year of inscription</li><li>A summary of each site from its Wikipedia article</li><li>Pictures and key facts</li><li>Which country is it in? When was it inscribed?</li><li>Seven question types</li></ul><h3>Simple and private</h3><ul><li>No accounts and no sign-in</li><li>Your favourites and quiz results stay on your device</li><li>Text works offline; pictures download when you are online</li><li>Free, with ads from Google</li></ul><p><b>Available for:</b> Android and iOS.</p><p><i>Article text and facts come from Wikipedia and are available under the Creative Commons Attribution-ShareAlike licence. This app is not affiliated with or endorsed by Wikipedia or the Wikimedia Foundation.</i></p><p>See the <a href=\"privacy-policies/heritage-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Reference",
+        "Education",
+        "Quiz",
+        "Offline text",
+        "Free with ads",
+        "Unesco",
+        "World Heritage",
+        "Landmarks"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/heritage-privacy.html",
+      "termsUrl": "privacy-policies/heritage-terms.html",
+      "guideUrl": "guides/heritage.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "emperors",
+      "name": "Roman Emperors",
+      "icon": "images/emperors/logo.png",
+      "landscapeImage": "images/emperors/landscape.png",
+      "shortDescription": "Every Roman and Byzantine emperor with reign, dynasty and a history quiz.",
+      "detailedDescription": "<h3>Every emperor of Rome and Byzantium.</h3><p>All 185 emperors of Rome and Byzantium from Augustus to Constantine XI, grouped by dynasty. See reign, birth, death and how each took power.</p><h3>What you get</h3><ul><li>185 emperors by era: Principate, Dominate and Byzantine</li><li>Jump to a dynasty such as Julio-Claudian, Flavian or Severan</li><li>Reign, dynasty, birth and death, predecessor and successor</li><li>How each emperor came to power</li><li>Who was the predecessor? When did they reign? Eleven question types</li></ul><h3>Simple and private</h3><ul><li>No accounts and no sign-in</li><li>Your favourites and quiz results stay on your device</li><li>Text works offline; pictures download when you are online</li><li>Free, with ads from Google</li></ul><p><b>Available for:</b> Android and iOS.</p><p><i>Article text and facts come from Wikipedia and are available under the Creative Commons Attribution-ShareAlike licence. This app is not affiliated with or endorsed by Wikipedia or the Wikimedia Foundation.</i></p><p>See the <a href=\"privacy-policies/emperors-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Reference",
+        "Education",
+        "Quiz",
+        "Offline text",
+        "Free with ads",
+        "Rome",
+        "Roman",
+        "Emperor"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/emperors-privacy.html",
+      "termsUrl": "privacy-policies/emperors-terms.html",
+      "guideUrl": "guides/emperors.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "nobel",
+      "name": "Nobel Prize Winners",
+      "icon": "images/nobel/logo.png",
+      "landscapeImage": "images/nobel/landscape.png",
+      "shortDescription": "Over 1,000 Nobel laureates across all six prizes, with a quiz.",
+      "detailedDescription": "<h3>Six prizes. More than a thousand laureates.</h3><p>Browse more than 1,000 Nobel Prize winners across all six categories. See the year, country, field and birth details, then test yourself with a quiz.</p><h3>What you get</h3><ul><li>Physics, Chemistry, Medicine, Literature, Peace and Economic Sciences</li><li>Search by name</li><li>Prize year, country, field and birth details</li><li>A readable summary from each Wikipedia article</li><li>Who won in this year? Which country? Twelve question types</li></ul><h3>Simple and private</h3><ul><li>No accounts and no sign-in</li><li>Your favourites and quiz results stay on your device</li><li>Text works offline; pictures download when you are online</li><li>Free, with ads from Google</li></ul><p><b>Available for:</b> Android and iOS.</p><p><i>Article text and facts come from Wikipedia and are available under the Creative Commons Attribution-ShareAlike licence. This app is not affiliated with or endorsed by Wikipedia or the Wikimedia Foundation.</i></p><p>See the <a href=\"privacy-policies/nobel-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Reference",
+        "Education",
+        "Quiz",
+        "Offline text",
+        "Free with ads",
+        "Nobel",
+        "Prize",
+        "Laureate"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/nobel-privacy.html",
+      "termsUrl": "privacy-policies/nobel-terms.html",
+      "guideUrl": "guides/nobel.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "aircraft",
+      "name": "Aircraft Encyclopedia",
+      "icon": "images/aircraft/logo.png",
+      "landscapeImage": "images/aircraft/landscape.png",
+      "shortDescription": "Nearly 2,000 aircraft: fighters, bombers and the most produced. With a quiz.",
+      "detailedDescription": "<h3>Fighters, bombers and the most-built aircraft ever.</h3><p>Explore nearly 2,000 aircraft, from the most produced of all time to fighters and bombers. See manufacturer, first flight, numbers built and users.</p><h3>What you get</h3><ul><li>Nearly 2,000 aircraft in three groups: most produced, fighters and bombers</li><li>Search by name</li><li>Manufacturer, country of origin, first flight, number built, primary users and status</li><li>A readable summary of each aircraft</li><li>Who built it? When did it first fly? Ten question types</li></ul><h3>Simple and private</h3><ul><li>No accounts and no sign-in</li><li>Your favourites and quiz results stay on your device</li><li>Text works offline; pictures download when you are online</li><li>Free, with ads from Google</li></ul><p><b>Available for:</b> Android and iOS.</p><p><i>Article text and facts come from Wikipedia and are available under the Creative Commons Attribution-ShareAlike licence. This app is not affiliated with or endorsed by Wikipedia or the Wikimedia Foundation.</i></p><p>See the <a href=\"privacy-policies/aircraft-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Reference",
+        "Education",
+        "Quiz",
+        "Offline text",
+        "Free with ads",
+        "Aircraft",
+        "Airplane",
+        "Aviation"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/aircraft-privacy.html",
+      "termsUrl": "privacy-policies/aircraft-terms.html",
+      "guideUrl": "guides/aircraft.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
+      }
+    },
+    {
+      "id": "instruments",
+      "name": "World Musical Instruments",
+      "icon": "images/instruments/logo.png",
+      "landscapeImage": "images/instruments/landscape.png",
+      "shortDescription": "Over 1,200 musical instruments from around the world, by family, with a quiz.",
+      "detailedDescription": "<h3>Strings, winds, drums, keyboards and electronic instruments from around the world.</h3><p>Browse over 1,200 musical instruments: strings, winds, drums, keyboards and electronic. See family, type and origin, save favourites, take a quiz. Text works offline.</p><h3>What you get</h3><ul><li>More than 1,200 instruments in six groups: strings, winds, drums, struck and shaken, keyboards and electronic</li><li>Browse by region: Africa, Americas, Asia, Europe, Middle East and Oceania</li><li>Search by name</li><li>Family, type and country of origin, with a readable summary and a picture of each instrument</li><li>Hear a sound sample of over 200 instruments (needs an internet connection)</li><li>Pictures and text laid out for phone and tablet</li><li>Which family is it? What kind of instrument? Where does it come from?</li></ul><h3>Simple and private</h3><ul><li>No accounts and no sign-in</li><li>Your favourites and quiz results stay on your device</li><li>Text works offline; pictures download when you are online</li><li>Free, with ads from Google</li></ul><p><b>Available for:</b> Android and iOS.</p><p><i>Article text and facts come from Wikipedia and are available under the Creative Commons Attribution-ShareAlike licence. This app is not affiliated with or endorsed by Wikipedia or the Wikimedia Foundation.</i></p><p>See the <a href=\"privacy-policies/instruments-disclaimer.html\">disclaimer</a>.</p>",
+      "features": [
+        "Reference",
+        "Education",
+        "Quiz",
+        "Offline text",
+        "Free with ads",
+        "Music",
+        "Instrument",
+        "Guitar"
+      ],
+      "screenshots": [],
+      "privacyPolicyUrl": "privacy-policies/instruments-privacy.html",
+      "termsUrl": "privacy-policies/instruments-terms.html",
+      "guideUrl": "guides/instruments.html",
+      "stores": {
+        "ios": null,
+        "android": null,
+        "windows": null
       }
     }
   ],
